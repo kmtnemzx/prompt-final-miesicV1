@@ -110,7 +110,14 @@
         <a href="#" class="brand">PromptFi</a>
 
         <!-- Live token ticker -->
-
+        <a
+          href="https://dexscreener.com/solana/FbKNm6qGeLVGkBw4sBY8hB72LGXS9NjBdKETDGM1pump"
+          target="_blank" rel="noopener"
+          id="token-ticker" class="ticker" aria-live="polite"
+          style="text-decoration: none;">
+          <button class="t-tab active" data-view="price">$—</button>
+          <button class="t-tab" data-view="mc">MC —</button>
+        </a>
 
         <div class="nav-actions">
           <div class="dropdown-container" style="position: relative;">
@@ -129,7 +136,7 @@
 
       <script>
         (() => {
-          const TOKEN = "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump"; // fartcoin test token
+          const TOKEN = "FbKNm6qGeLVGkBw4sBY8hB72LGXS9NjBdKETDGM1pump"; // fartcoin test token
           const API  = `https://api.dexscreener.com/latest/dex/tokens/${TOKEN}`;
 
           const $ticker   = document.getElementById('token-ticker');
